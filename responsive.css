@@ -1,0 +1,103 @@
+
+/* Planshetlar */
+
+@media (max-width: 768px) {
+
+    body {
+        padding: 15px;
+        align-items: flex-start;
+    }
+
+    .game-container {
+        max-width: 420px;
+    }
+
+    .header h1 {
+        font-size: 26px;
+    }
+
+    .stat h2 {
+        font-size: 17px;
+    }
+}
+
+/* Telefonlar */
+
+@media (max-width: 480px) {
+
+    body {
+        padding: 10px;
+    }
+
+    .game-container {
+        width: 100%;
+    }
+
+    .header h1 {
+        font-size: 23px;
+    }
+
+    .stats {
+        gap: 6px;
+    }
+
+    .stat {
+        padding: 10px 3px;
+    }
+
+    .stat small {
+        font-size: 9px;
+    }
+
+    .stat h2 {
+        font-size: 15px;
+    }
+
+    .controls {
+        flex-wrap: wrap;
+    }
+
+    .steering {
+        gap: 8px;
+    }
+
+    .steering button {
+        width: 55px;
+        height: 48px;
+    }
+
+    .actions {
+        gap: 6px;
+    }
+
+    .actions button {
+        padding: 11px 12px;
+        font-size: 11px;
+    }
+
+    .hint {
+        font-size: 10px;
+    }
+}
+
+/* Juda kichik ekranlar */
+
+@media (max-width: 350px) {
+
+    .header h1 {
+        font-size: 19px;
+    }
+
+    .controls {
+        justify-content: center;
+    }
+
+    .actions {
+        width: 100%;
+        justify-content: center;
+    }
+
+    .actions button {
+        flex: 1;
+    }
+}

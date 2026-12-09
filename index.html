@@ -1,0 +1,72 @@
+
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CAR RACING | 2D Game</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="responsive.css">
+</head>
+<body>
+
+    <div class="game-container">
+
+        <header class="header">
+            <h1>CAR <span>RACING</span></h1>
+            <div class="best">BEST: <span id="best">0</span></div>
+        </header>
+
+        <div class="stats">
+            <div class="stat">
+                <small>SCORE</small>
+                <h2 id="score">0</h2>
+            </div>
+
+            <div class="stat">
+                <small>SPEED</small>
+                <h2><span id="speed">0</span> KM/H</h2>
+            </div>
+
+            <div class="stat">
+                <small>LEVEL</small>
+                <h2 id="level">1</h2>
+            </div>
+        </div>
+
+        <div class="game-area">
+
+            <canvas id="gameCanvas" width="360" height="600"></canvas>
+
+            <div class="overlay" id="overlay">
+                <h2 id="message">CAR RACING</h2>
+                <p id="description">
+                    Mashinani boshqaring va to‘siqlardan qoching!
+                </p>
+                <button id="startBtn">START GAME</button>
+            </div>
+
+        </div>
+
+        <div class="controls">
+            <div class="steering">
+                <button id="leftBtn">◀</button>
+                <button id="rightBtn">▶</button>
+            </div>
+
+            <div class="actions">
+                <button id="pauseBtn">PAUSE</button>
+                <button id="restartBtn">RESTART</button>
+            </div>
+        </div>
+
+        <p class="hint">
+            Boshqaruv: ← → yoki A / D tugmalari
+        </p>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
